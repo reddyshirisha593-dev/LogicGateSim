@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logic Gate Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Logic Gate Simulator</h1>
+        <p class="subtitle">Simulate basic digital logic gates</p>
+
+        <div class="input-section">
+            <div class="input-box">
+                <label>Input A</label>
+                <button id="inputA" class="input-btn off" onclick="toggleInput('A')">
+                    0
+                </button>
+            </div>
+
+            <div class="input-box">
+                <label>Input B</label>
+                <button id="inputB" class="input-btn off" onclick="toggleInput('B')">
+                    0
+                </button>
+            </div>
+        </div>
+
+        <div class="gate-section">
+            <label for="gate">Select Logic Gate</label>
+
+            <select id="gate" onchange="simulate()">
+                <option value="AND">AND</option>
+                <option value="OR">OR</option>
+                <option value="NOT">NOT</option>
+                <option value="NAND">NAND</option>
+                <option value="NOR">NOR</option>
+                <option value="XOR">XOR</option>
+                <option value="XNOR">XNOR</option>
+            </select>
+        </div>
+
+        <div class="gate-display">
+            <div class="wire">
+                <span>A</span>
+                <div class="line"></div>
+            </div>
+
+            <div class="gate-symbol" id="gateSymbol">
+                AND
+            </div>
+
+            <div class="wire">
+                <div class="line"></div>
+                <span>Output</span>
+            </div>
+        </div>
+
+        <div class="output-section">
+            <h2>Output</h2>
+            <div id="output" class="output off">0</div>
+            <p id="outputText">Output is LOW</p>
+        </div>
+
+        <div class="truth-table-section">
+            <h2>Truth Table</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Input A</th>
+                        <th>Input B</th>
+                        <th>Output</th>
+                    </tr>
+                </thead>
+
+                <tbody id="truthTable">
+                </tbody>
+            </table>
+        </div>
+
+        <button class="reset-btn" onclick="resetSimulator()">
+            Reset Simulator
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

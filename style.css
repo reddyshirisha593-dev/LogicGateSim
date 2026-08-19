@@ -1,0 +1,213 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: white;
+    min-height: 100vh;
+    padding: 30px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: #ffffff;
+    color: #222;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+h1 {
+    color: #243b55;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.input-section {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-bottom: 30px;
+}
+
+.input-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-weight: bold;
+}
+
+.input-btn {
+    width: 90px;
+    height: 60px;
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.input-btn:hover {
+    transform: scale(1.05);
+}
+
+.off {
+    background: #e74c3c;
+}
+
+.on {
+    background: #27ae60;
+}
+
+.gate-section {
+    margin: 25px 0;
+}
+
+.gate-section label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+select {
+    width: 220px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 2px solid #243b55;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.gate-display {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 40px 0;
+    gap: 15px;
+}
+
+.wire {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: bold;
+}
+
+.line {
+    width: 80px;
+    height: 5px;
+    background: #333;
+    border-radius: 5px;
+}
+
+.gate-symbol {
+    background: #243b55;
+    color: white;
+    padding: 25px 35px;
+    border-radius: 12px;
+    font-size: 22px;
+    font-weight: bold;
+    min-width: 110px;
+}
+
+.output-section {
+    margin: 30px 0;
+}
+
+.output-section h2,
+.truth-table-section h2 {
+    margin-bottom: 15px;
+    color: #243b55;
+}
+
+.output {
+    width: 100px;
+    height: 100px;
+    margin: auto;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.output-section p {
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+.truth-table-section {
+    margin-top: 35px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background: #243b55;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+    border: 1px solid #ddd;
+}
+
+tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+.reset-btn {
+    margin-top: 30px;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 8px;
+    background: #243b55;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.reset-btn:hover {
+    background: #141e30;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    .input-section {
+        gap: 30px;
+    }
+
+    .gate-display {
+        flex-direction: column;
+    }
+
+    .line {
+        width: 50px;
+    }
+}
